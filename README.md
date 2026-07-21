@@ -9,9 +9,9 @@ The goal of this project was to understand the complete machine learning workflo
 
 This project uses the **IBM Telco Customer Churn** dataset obtained from Kaggle.
 
-Dataset: :[contentReference[oaicite:0]{index=0}](https://www.kaggle.com/datasets/yeanzc/telco-customer-churn-ibm-dataset)
+Dataset: https://www.kaggle.com/datasets/yeanzc/telco-customer-churn-ibm-dataset
 
-The dataset was originally published as part of the IBM Sample Data Sets and is widely used for machine learning classification and customer churn prediction tasks. :contentReference[oaicite:1]{index=1}
+The dataset was originally published as part of the IBM Sample Data Sets and is widely used for machine learning classification and customer churn prediction tasks.
 
 The dataset contains information about telecom customers, including:
 
